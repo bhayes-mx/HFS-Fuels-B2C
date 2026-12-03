@@ -43,4 +43,4 @@ function apply(){const t=q.trim().toLowerCase();let any=0;document.querySelector
 function mount(qs){cat=new URLSearchParams(qs||'').get('c')||'all';q='';apply()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-fqc]');if(b){cat=b.dataset.fqc;apply()}});
 document.addEventListener('input',e=>{if(e.target.id==='fq-q'){q=e.target.value;apply()}});
-window.HFSFaqs={render,mount};})();
+window.HFSFaqs={render,mount,data:C};})();

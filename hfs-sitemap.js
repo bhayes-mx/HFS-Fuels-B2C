@@ -28,12 +28,12 @@ window.HFS_SITEMAP = [
 ];
 // Utility pages (eyebrow + footer only)
 window.HFS_UTILITY = [
- {id:'ask-sinclair',name:'Ask Sinclair'},{id:'faqs',name:'FAQs'},{id:'request-a-partnership',name:'Request a Partnership'},{id:'work-with-us',name:'Work with Us'},{id:'contact-us',name:'Contact Us'},{id:'customer-service',name:'Customer Service'},{id:'wholesale-supply',name:'Wholesale Supply'},{id:'newsletter-signup',name:'Newsletter Signup'},{id:'social-media',name:'Social Media'},{id:'hf-sinclair-corporate',ext:'https://www.hfsinclair.com/about-us/corporate-profile/default.aspx',name:'HF Sinclair Corporate'},
+ {id:'ask-sinclair',name:'Ask Sinclair'},{id:'faqs',name:'FAQs'},{id:'request-a-partnership',name:'Request a Partnership'},{id:'work-with-us',name:'Work with Us'},{id:'contact-us',name:'Contact Us'},{id:'directory',name:'Directory'},{id:'hf-sinclair-contacts',name:'HF Sinclair Corporate Contacts'},{id:'customer-service',name:'Customer Service'},{id:'wholesale-supply',name:'Wholesale Supply'},{id:'newsletter-signup',name:'Newsletter Signup'},{id:'social-media',name:'Social Media'},{id:'hf-sinclair-corporate',ext:'https://www.hfsinclair.com/about-us/corporate-profile/default.aspx',name:'HF Sinclair Corporate'},
  {id:'privacy-policy',name:'Privacy Policy'},{id:'terms-of-use',name:'Terms of Use'},{id:'cookie-policy',name:'Cookie Policy'},{id:'manage-cookies',name:'Manage Cookies'},{id:'accessibility',name:'Accessibility'}
 ];
 window.HFS_FOOTER = [
  [['Find a Station','find-a-station'],['Download DINOPAY','download-the-apps'],['Active Promotions','active-promotions'],['DINO Store','@https://mydinostore.com/'],['Loyalty Program','loyalty']],
  [['Become a Distributor','become-a-distributor'],['Become a Dealer','become-a-dealer'],['Become a Licensee','licensees'],['Start a Joint Venture','joint-venture'],['B2B Portal Login','@https://distributors.hfsinclair.com/s/login/?ec=302&startURL=%2Fs%2F']],
- [['Safety Data Sheets','our-history'],['Fuel Quality','quality-fuels'],['Press Releases','press-releases'],['Driver Tools','on-the-road'],['HF Sinclair Corporate','hf-sinclair-corporate']],
+ [['Safety Data Sheets','@https://www.hfsinclair.com/operations/products/safety-data-sheets/default.aspx'],['Fuel Quality','quality-fuels'],['Press Releases','press-releases'],['Driver Tools','on-the-road'],['HF Sinclair Corporate','hf-sinclair-corporate']],
  [['Contact Sinclair','contact-us'],['Get Email Updates','newsroom']]
 ];
