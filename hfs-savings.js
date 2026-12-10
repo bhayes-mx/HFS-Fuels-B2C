@@ -2,7 +2,7 @@
 // Sample cents-per-gallon values — confirm with program owners.
 const PROGS=[
  {id:'dinopay',name:'DINOPAY',cpg:10,d:'Pay at the pump from your phone'},
- {id:'mydino',name:'MyDINO Rewards',cpg:5,d:'Earn points on every gallon, redeemed as cents off'}];
+ {id:'mydino',name:'DINOPAY with Mobile Advantage',cpg:5,d:'Earn points on every gallon, redeemed as cents off'}];
 const FLEET={gas:5,diesel:8};// Sinclair Fleet Card ¢/gal, sample
 const FREQ=[[2,'Twice a week'],[1,'Weekly'],[.5,'Every 2 weeks'],[12/52,'Monthly']];
 const FUEL=[['gas','Gasoline'],['diesel','Diesel'],['mixed','Mixed fleet']];

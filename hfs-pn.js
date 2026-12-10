@@ -109,7 +109,7 @@ ${tl('hj','pnHJP','The process','Six steps to a Sinclair joint venture',HJ_ST)}
 ${sec('pnHJR','Roles','Who brings what',split(HJ_SPLIT))}
 ${sec('pnHJS','Shared outcomes','Ownership, risk and return',`<div class="pn-prod">${JV_SHARE.map(([ic,t,d])=>`<div class="lc-i"><span class="ms">${ic}</span><div><h3>${t}</h3><p>${d}</p></div></div>`).join('')}</div>`)}
 ${faq('pnHJF','Common joint venture questions',HJ_FAQ)}
-${cta('pnHJX','Ready to talk?','Start a joint venture conversation','Share the opportunity and a Sinclair representative will follow up. Not sure a joint venture is the right fit? Compare all four partner types.',btn('red',T.jv,'Request More Details')+btn('',href('partner-with-sinclair')+'?s=finder','Find My Fit'))}</div>`}
+${cta('pnHJX','Ready to talk?','Start a joint venture conversation','Share the opportunity and a Sinclair representative will follow up. Not sure a joint venture is the right fit? Compare our partner types.',btn('red',T.jv,'Request More Details')+btn('',href('partner-with-sinclair')+'?s=finder','Find My Fit'))}</div>`}
 
 /* ---------- Fleets ---------- */
 const FC={apply:'https://apply.wexinc.com/SelfRegister?pgm=sinclairfleettrack',login:'https://sinclair.wexonline.com/',compare:'https://www.sinclairfleettrack.com/fleet-card-comparison/',contact:'https://www.sinclairfleettrack.com/contact-us/',tel:'tel:1-866-300-5469'};

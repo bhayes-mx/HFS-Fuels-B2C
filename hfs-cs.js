@@ -27,4 +27,4 @@ function mount(qs){const fm=document.getElementById('cs-form');if(!fm)return;
  const t=new URLSearchParams(qs||'').get('topic');if(t&&BY[t]){fm.querySelector(`input[value="${t}"]`).checked=true;pick(t)}
  fm.onsubmit=e=>{e.preventDefault();if(!fm.checkValidity()){fm.reportValidity();return}const ref='CS-'+Math.random().toString(36).slice(2,8).toUpperCase(),k=fm.querySelector('input[name="cs-topic"]:checked').value;
   fm.parentElement.innerHTML=`<div class="akf-done"><span class="ms">check_circle</span><h2>Thanks, we got your report.</h2><p>Your reference number is <b>${ref}</b>. Our customer service team will follow up about your ${esc(BY[k].t.toLowerCase())} report by email.</p><a href="#/customer-service">Report another issue</a></div>`;window.scrollTo(0,0)}}
-window.HFSCS={render,mount};})();
+window.HFSCS={render,mount,T,ME};})();
