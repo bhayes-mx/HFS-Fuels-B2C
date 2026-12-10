@@ -19,8 +19,7 @@ window.HFS_SITEMAP = [
 {id:'partner-with-us',name:'Our Network',logins:[{name:'B2B Portal',href:'https://distributors.hfsinclair.com/s/login/?ec=302&startURL=%2Fs%2F'},{name:'Brand Excellence',href:'#'},{name:'Fleet Track Online',href:'#'}],children:[
  {id:'distributors',name:'Distributors',f:[{name:'Link to Portal',href:'login.html'}],children:[{id:'become-a-distributor',name:'Become a Distributor'},{id:'wholesale-supply',name:'Wholesale Supply'},{id:'terminal-map',name:'Terminal Map'}]},
  {id:'dealers',name:'Dealers',f:[{name:'Link to Portal',href:'login.html'}],children:[{id:'become-a-dealer',name:'Become a Dealer',f:[{name:'Dealer Network'}]},{id:'branding-opportunities',name:'Branding Opportunities'},{id:'operational-support',name:'Operational Support',desc:'POS systems, DINOPAY integration',menuDesc:false}]},
- {id:'licensees',name:'Licensees',children:[{id:'request-details',name:'Request Details'}]},
- {id:'joint-venture',name:'Joint Venture',children:[{id:'request-details',name:'Request Details'}]}]},
+ {id:'licensees',name:'Licensees',children:[{id:'request-details',name:'Request Details'}]}]},
 {id:'our-story',name:'About Us',children:[
  {id:'sinclair-heritage',mw:161,name:'Sinclair Heritage',children:[{id:'sinclair-today',name:'Sinclair Today'},{id:'our-history',name:'Our History Timeline'},{id:'interactive-gallery',name:'Interactive Gallery',desc:'Vintage advertising, historic stations, & parade appearances',menuDesc:false},{id:'our-footprint',name:'Our Footprint'}]},
  {id:'partnerships',mw:181,name:'Partnerships',children:[{id:'fueling-folds-of-honor',name:'Folds of Honor'},{id:'brand-partnerships',name:'Brand Partnerships'},{id:'seasonal-giveaways',name:'Corporate Partnerships'},{id:'sponsorships',name:'Sponsorships'}]},
@@ -33,7 +32,7 @@ window.HFS_UTILITY = [
 ];
 window.HFS_FOOTER = [
  [['Find a Station','find-a-station'],['Download DINOPAY','download-the-apps'],['Active Promotions','active-promotions'],['DINO Store','@https://mydinostore.com/'],['Loyalty Program','loyalty']],
- [['Become a Distributor','become-a-distributor'],['Become a Dealer','become-a-dealer'],['Become a Licensee','licensees'],['Start a Joint Venture','joint-venture'],['B2B Portal Login','@https://distributors.hfsinclair.com/s/login/?ec=302&startURL=%2Fs%2F']],
+ [['Become a Distributor','become-a-distributor'],['Become a Dealer','become-a-dealer'],['Become a Licensee','licensees'],['Find My Fit','find-my-fit'],['B2B Portal Login','@https://distributors.hfsinclair.com/s/login/?ec=302&startURL=%2Fs%2F']],
  [['Safety Data Sheets','@https://www.hfsinclair.com/operations/products/safety-data-sheets/default.aspx'],['Fuel Quality','quality-fuels'],['Press Releases','press-releases'],['Driver Tools','on-the-road'],['HF Sinclair Corporate','hf-sinclair-corporate']],
  [['Contact Sinclair','contact-us'],['Get Email Updates','newsroom']]
 ];

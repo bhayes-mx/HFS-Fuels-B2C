@@ -1,7 +1,7 @@
 (function(){
 const ck='<span class="ms">check_circle</span>';
 const B2B='https://distributors.hfsinclair.com/s/login/?ec=302&startURL=%2Fs%2F',DPORTAL='login.html';
-const T={dist:'#/contact-us?topic=distributor',deal:'#/contact-us?topic=dealer',jv:'#/contact-us?topic=jv',ws:'#/contact-us?topic=wholesale'};
+const T={dist:'#/contact-us?topic=distributor',deal:'#/contact-us?topic=dealer',ws:'#/contact-us?topic=wholesale'};
 const ar='<span class="ms">arrow_forward</span>';
 const btn=(cls,h,t,x)=>`<a class="hbtn${cls?' '+cls:''}" href="${h}"${x?' target="_blank" rel="noopener"':''}>${t}${x?'<span class="ms">open_in_new</span><span class="sr-only"> (opens in a new tab)</span>':cls==='green'||cls==='red'?ar:''}</a>`;
 const hero=(o,id,k,h,p,acts,slot,ph,side)=>`<section class="st-hero lc-hero" aria-labelledby="${id}"><div class="st-hc"><span class="kicker">${k}</span><h1 id="${id}">${h}</h1><p>${p}</p><div class="lc-acts">${acts}</div></div>${side||`<div class="lc-im"><image-slot id="${slot}" shape="rounded" radius="24"${slot==='pn-fleet'?' fit="contain"':''}${o.src(slot)} placeholder="${ph}"></image-slot></div>`}</section>`;
@@ -85,32 +85,6 @@ ${sec('pnOR','Resources','Support for every part of your station',`<div class="p
 ${sec('pnOC','Who to contact','Get the right help, fast',`<div class="pn-who">${OS_C.map(([ic,t,d,h])=>`<div class="wy-p"><div class="wy-ph"><span class="ms">${ic}</span><div><h3>${t}</h3><small>${d}</small></div></div>${h?`<a class="wy-go" href="${h}">Send a request${ar}</a>`:`<a class="wy-go" href="${DPORTAL}">Find in the Dealer Portal${ar}</a>`}</div>`).join('')}</div>`)}
 ${cta('pnOX','Not a dealer yet?','Bring these resources to your station','Find out what it takes to brand your station Sinclair.',btn('red',href('become-a-dealer'),'Become a Dealer')+btn('',href('dealers'),'Dealers'))}</div>`}
 
-/* ---------- Joint Venture ---------- */
-const JV_WHO=[['domain','Real estate developers','Developers with a site suited to a fuel station, travel center or c-store.'],['apartment','Retail operators','Operators ready to co-invest in new Sinclair locations.'],['account_balance','Investors','Investment groups looking for a partner with deep fuel expertise.'],['factory','Infrastructure partners','Partners in terminals, storage and fuel logistics.']];
-const JV_KIND=[['local_gas_station','New fuel sites','Ground-up Sinclair stations in growing markets.'],['local_shipping','Travel centers','Larger sites on major routes with fuel, food and truck services.'],['warehouse','Terminals & infrastructure','Storage, terminal and logistics assets that strengthen supply.']];
-const JV_SHARE=[['pie_chart','Shared ownership','You and Sinclair each hold a stake in the venture, set out in the agreement.'],['balance','Shared risk','Investment and operating risk are shared in line with each partner’s stake.'],['trending_up','Shared return','Profits are shared according to the agreed structure.']];
-function jointVenture(o){const {href}=o;const hw=href('how-joint-ventures-work');
-return `<div class="wrap wy lc pn">${o.crumbs}
-${hero(o,'pnJH','Joint Venture','Build something new with Sinclair','Co-invest with Sinclair in new sites or fuel infrastructure. You bring the opportunity; we bring the brand, supply and decades of fuel expertise.',btn('green',hw,'How Joint Ventures Work')+btn('',T.jv,'Request More Details'),'pn-jv','New Sinclair site under construction photo')}
-${sec('pnJW','Who it’s for','Is a joint venture right for you?',cards(JV_WHO))}
-${sec('pnJK','Opportunities','What we build together',`<div class="pn-who">${JV_KIND.map(([ic,t,d])=>`<div class="wy-p"><div class="wy-ph"><span class="ms">${ic}</span><div><h3>${t}</h3><small>${d}</small></div></div></div>`).join('')}</div>`)}
-${sec('pnJS','How it’s shared','Ownership, risk and return',`<div class="pn-prod">${JV_SHARE.map(([ic,t,d])=>`<div class="lc-i"><span class="ms">${ic}</span><div><h3>${t}</h3><p>${d}</p></div></div>`).join('')}</div>`)}
-${sec('pnJV','Compare','Joint Venture or Dealer?',split([['Joint Venture',['You co-invest with Sinclair in a new site or asset','Ownership, risk and return are shared','Sinclair is involved from planning to operation','Best for new builds and larger projects'],['How Joint Ventures Work',hw]],['Dealer',['You own and run a Sinclair-branded station','You carry the investment and keep the return','Supplied through a Sinclair distributor','Best for existing stations or single sites'],['Explore Dealers',href('dealers')]]]))}
-${cta('pnJX','Next step','See how a joint venture comes together','Walk through the process from first conversation to opening day.',btn('red',hw,'How Joint Ventures Work')+btn('',T.jv,'Request More Details'))}</div>`}
-
-const HJ_NEED=['A description of the site or project','Location, size and current status of the site','Your proposed role and investment','Market or traffic information you have','Your target timeline'];
-const HJ_ST=[['forum','Introduction','Share the opportunity and your goals with the Sinclair team.'],['analytics','Feasibility','Together we study the market, site, traffic and costs.'],['handshake','Structure','Agree on ownership, investment, risk and how returns are shared.'],['engineering','Design & build','Plan, permit and build the site to Sinclair standards.'],['celebration','Opening','Open the site with Sinclair fuel, imaging and launch marketing.'],['monitoring','Operate & grow','Run the venture together, with regular reviews and support.']];
-const HJ_SPLIT=[['Sinclair brings',['The Sinclair brand and DINO imaging','Fuel supply from HF Sinclair refineries','Site planning and fuel retail expertise','Marketing, DINOPAY® and MyDINO Rewards','Its share of the investment']],['You bring',['The site, project or local opportunity','Your share of the investment','Local market knowledge and relationships','Operating capability, depending on the structure','A long-term commitment to the venture']]];
-const HJ_FAQ=[['How is ownership split?','Every venture is different. Ownership, investment and returns are set out in the agreement during the structure step.'],['What size of project do you consider?','We look at single sites, travel centers and infrastructure. Share the details and we’ll tell you if it’s a fit.'],['Who runs the site day to day?','It depends on the structure. Some partners operate the site; in others, Sinclair or a third party does.'],['How long does it take?','Timelines depend on feasibility, permitting and construction. Your Sinclair contact will give you an estimate early on.'],['How is a joint venture different from becoming a dealer?','In a joint venture, you and Sinclair co-invest and share risk and return. A dealer owns and runs a branded station on their own.']];
-function howJV(o){const {href}=o;
-return `<div class="wrap wy lc pn">${o.crumbs}
-${hero(o,'pnHJH','How joint ventures work','From first conversation to opening day','Here’s how a joint venture with Sinclair comes together: the steps, what each partner brings, and what to prepare.',btn('green',T.jv,'Request More Details'),'','',need('pnHJN','Get ready','What to prepare',HJ_NEED))}
-${tl('hj','pnHJP','The process','Six steps to a Sinclair joint venture',HJ_ST)}
-${sec('pnHJR','Roles','Who brings what',split(HJ_SPLIT))}
-${sec('pnHJS','Shared outcomes','Ownership, risk and return',`<div class="pn-prod">${JV_SHARE.map(([ic,t,d])=>`<div class="lc-i"><span class="ms">${ic}</span><div><h3>${t}</h3><p>${d}</p></div></div>`).join('')}</div>`)}
-${faq('pnHJF','Common joint venture questions',HJ_FAQ)}
-${cta('pnHJX','Ready to talk?','Start a joint venture conversation','Share the opportunity and a Sinclair representative will follow up. Not sure a joint venture is the right fit? Compare our partner types.',btn('red',T.jv,'Request More Details')+btn('',href('partner-with-sinclair')+'?s=finder','Find My Fit'))}</div>`}
-
 /* ---------- Fleets ---------- */
 const FC={apply:'https://apply.wexinc.com/SelfRegister?pgm=sinclairfleettrack',login:'https://sinclair.wexonline.com/',compare:'https://www.sinclairfleettrack.com/fleet-card-comparison/',contact:'https://www.sinclairfleettrack.com/contact-us/',tel:'tel:1-866-300-5469'};
 const FC_TIERS=[['1–499','1¢'],['500–1,499','2¢'],['1,500–3,999','3¢'],['4,000–6,999','4¢'],['7,000–9,999','5¢'],['10,000+','6¢']];
@@ -152,7 +126,7 @@ ${sec('pnAD','Everyday savings','Save more with DINOPAY®',`<div class="pn-dp"><
 <section class="pn-loy" aria-labelledby="pnAL"><div><span class="kicker">Coming soon</span><h2 id="pnAL">A new way to be rewarded at Sinclair</h2><p>Our upcoming loyalty app will bring member benefits, partner deals and rewards together in one place.</p></div>${btn('red',href('loyalty'),'Explore the Loyalty Program')}</section>
 ${cta('pnAX','Never miss a deal','Be first to hear about the next promotion','New offers and giveaways land in DINOPAY and on our social channels first.',btn('red',href('download-the-apps'),'Get DINOPAY®')+btn('',SW_IG,'Follow @sinclairoilcorp',1))}</div>`}
 
-const P={'fleets':fleets,'active-promotions':activePromos,'sweepstakes-giveaways':sweeps,'distributors':distributors,'become-a-distributor':becomeDistributor,'wholesale-supply':wholesale,'dealers':dealers,'become-a-dealer':becomeDealer,'operational-support':opsSupport,'joint-venture':jointVenture,'how-joint-ventures-work':howJV};
+const P={'fleets':fleets,'active-promotions':activePromos,'sweepstakes-giveaways':sweeps,'distributors':distributors,'become-a-distributor':becomeDistributor,'wholesale-supply':wholesale,'dealers':dealers,'become-a-dealer':becomeDealer,'operational-support':opsSupport};
 function render(id,o){o.tcount=o.tcount||'23';return P[id](o)}
 
 function mountTL(tl){const steps=TL[tl.dataset.tl];const N=steps.length,nodes=[...tl.querySelectorAll('.lc-node')],Pn=tl.querySelector('.lc-panel'),arr=tl.querySelectorAll('.lc-arr');let cur=0,auto=null,touched=false;
