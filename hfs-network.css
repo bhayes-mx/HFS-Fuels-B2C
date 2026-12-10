@@ -20,7 +20,7 @@
 .mlead{margin-top:16px;background:var(--s-low);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}.mlead b{font:700 16px/1.25 var(--fa)}.mlead p{margin:0;font-size:13px;line-height:1.4;color:var(--on-sv)}.mlead .pws-btn{margin-top:4px;padding:9px 14px;font-size:13px}.mlead-l{display:flex;flex-direction:column;gap:2px;margin-top:2px}.mlead-l a{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 0;font-size:14px;font-weight:600;color:var(--p)}.mlead-l a .ms{font-size:16px}.mlead-l a:hover{color:var(--red);text-decoration:none}
 .mega .wrap:has(.mlead){grid-template-columns:240px minmax(0,1fr)}
 .mega .wrap:has(.mlead) .mega-cols{grid-auto-columns:minmax(0,1fr)}
-.mega .wrap:has(.mlead) .mcol{width:auto;min-width:0}
+.mega .wrap:has(.mlead) .mcol{width:var(--ln,176px);min-width:0}
 .mega .wrap:has(.mlead) .mcol>a.ml{white-space:normal}
 .mega .wrap:has(.mlead) .mcol>a.mh.has-sub{white-space:normal}
 .mcol>a.ml .ml-x{font-size:15px;margin-left:6px;vertical-align:-2px;color:var(--p)}

@@ -68,7 +68,7 @@ function stationForm(g){
  const cbs=[...g.querySelectorAll('input[name=hub-topic]')],sync=()=>{const on=cbs.filter(c=>c.checked).map(c=>c.value);g.querySelectorAll('.hub-tb').forEach(b=>{const v=on.includes(b.dataset.t);b.hidden=!v;b.disabled=!v});cbs[0].setCustomValidity(on.length?'':'Select at least one topic.')};
  cbs.forEach(c=>c.onchange=sync);sync()}
 const GC=()=>{for(const a of window.HFS_SITEMAP||[])for(const b of a.children||[])if(b.id==='gift-cards')return b.children;return []};
-const get=k=>{const [s,id]=k.split(':');if(k==='x:giftcards')return {src:'x',k,ic:'redeem',t:'Gift Cards',d:'Buy, check a balance or place a bulk order online — no form needed.'};if(s==='g'){const g=G.find(x=>x.k===id);return g&&{src:'g',k,ic:g.ic,t:g.t,d:'Join our network, wholesale supply, merchant support and partnerships.'}}if(s==='r'){const t=HFSCS.T.find(x=>x.k===id);return t&&{src:'r',k,ic:t.ic,t:RN[id]||t.t,d:RD[id]||t.d,fl:(RX[id]?t.fl.filter(f=>!RX[id].includes(f[0])):t.fl).map(f=>RO[id]&&RO[id][f[0]]?[f[0],f[1],RO[id][f[0]],...f.slice(3)]:f)}}const f=HFSContact.forms()[id];return f&&{src:'f',k,id,ic:f.ic,t:f.t,d:f.d,fl:f.fl,lk:f.lk}};
+const get=k=>{const [s,id]=k.split(':');if(k==='x:giftcards')return {src:'x',k,ic:'redeem',t:'Gift Cards',d:'Buy, check a balance or place a bulk order online — no form needed.'};if(s==='g'){const g=G.find(x=>x.k===id);return g&&{src:'g',k,ic:g.ic,t:g.t,d:'Join our network, wholesale supply, merchant support and partnerships.'}}if(s==='r'){const t=HFSCS.T.find(x=>x.k===id);return t&&{src:'r',k,ic:t.ic,t:RN[id]||t.t,d:RD[id]||t.d,fl:(RX[id]?t.fl.filter(f=>!RX[id].includes(f[0])):t.fl).map(f=>RO[id]&&RO[id][f[0]]?[f[0],f[1],RO[id][f[0]],...f.slice(3)]:f)}}const f=HFSContact.forms()[id];return f&&{src:'f',k,id,ic:f.ic,t:f.t,d:f.d,fl:f.fl,lk:f.lk,nf:f.nf,fq:f.fq}};
 const $=id=>document.getElementById(id);
 function render(o){const {crumbs,href}=o;H=href;
 return `<div class="wrap">${crumbs}<div class="akf ct cs hub">
@@ -94,6 +94,7 @@ function desc(x){$('hub-desc').innerHTML=`<span class="ms" aria-hidden="true">${
 function closeQuiz(){const q=$('hub-quiz');if(!q)return;q.hidden=true;q.innerHTML='';$('hub-fit').setAttribute('aria-expanded','false')}
 function choose(k,go){const x=k&&get(k),r=$('hub-rest');cur=k;if(!x){r.hidden=true;return}
  if(x.src==='x'){$('hub-net').hidden=true;$('hub-sub').required=false;closeQuiz();desc(x);$('hub-fields').innerHTML=`<div class="hub-gc w">${GC().map(g=>`<a href="${g.ext}" target="_blank" rel="noopener"><span>${esc(g.name)}</span><span class="ms" aria-hidden="true">open_in_new</span><span class="sr-only"> (opens in a new tab)</span></a>`).join('')}</div>`;$('hub-ft').hidden=true;r.hidden=false;cur=null;return}
+ if(x.nf){$('hub-net').hidden=true;$('hub-sub').required=false;closeQuiz();desc(x);$('hub-fields').innerHTML=HFSContact.noForm(x);$('hub-ft').hidden=true;r.hidden=false;cur=null;return}
  const net=k==='f:network';$('hub-net').hidden=!net;$('hub-sub').required=net;if(!net){$('hub-sub').value='';closeQuiz()}
  desc(x);fields(net?null:x);r.hidden=false;
  if(go){const hd=document.querySelector('header.main'),off=(hd?hd.getBoundingClientRect().bottom:72)+16;window.scrollTo({top:r.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})}}
